@@ -4,8 +4,6 @@
     Title="FinanceControl">
 
     <ShellContent
-        Title="MainPage"
         ContentTemplate="{DataTemplate local:MainPage}"
         Route="MainPage" />
-
 </Shell>
