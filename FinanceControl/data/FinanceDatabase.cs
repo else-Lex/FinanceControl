@@ -30,7 +30,7 @@ public class FinanceDatabase
     }
 
     // Метод для добавления новой транзакции в базу данных
-    public async Task<int> AddSync(Transaction transaction)
+    public async Task<int> AddAsync(Transaction transaction)
     {
         // Убедиться, что таблица создана перед добавлением данных
         await _initialization; 
