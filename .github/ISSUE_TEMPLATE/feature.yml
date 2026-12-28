@@ -1,0 +1,10 @@
+name: Feature request
+description: Describe a Finance Control workflow that needs improvement.
+body:
+  - type: textarea
+    id: workflow
+    attributes:
+      label: Workflow and desired outcome
+      description: Use synthetic examples and identify the Android version if relevant.
+    validations:
+      required: true

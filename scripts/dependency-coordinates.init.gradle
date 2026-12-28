@@ -1,0 +1,14 @@
+gradle.projectsEvaluated {
+    def app = rootProject.findProject(':app')
+    app.tasks.register('auditReleaseCoordinates') {
+        doLast {
+            def components = app.configurations.releaseRuntimeClasspath.incoming.resolutionResult.allComponents
+            components.collect { it.id }
+                .findAll { it instanceof org.gradle.api.artifacts.component.ModuleComponentIdentifier }
+                .collect { "audit-coordinate:$it.group:$it.module:$it.version" }
+                .unique()
+                .sort()
+                .each { println(it) }
+        }
+    }
+}

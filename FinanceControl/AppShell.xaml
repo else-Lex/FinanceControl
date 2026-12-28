@@ -1,9 +1,0 @@
-<Shell
-    x:Class="FinanceControl.AppShell"
-    xmlns:local="clr-namespace:FinanceControl"
-    Title="FinanceControl">
-
-    <ShellContent
-        ContentTemplate="{DataTemplate local:MainPage}"
-        Route="MainPage" />
-</Shell>
