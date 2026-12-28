@@ -1,0 +1,17 @@
+name: Bug report
+description: Report a reproducible Finance Control bug with synthetic data.
+title: "[Bug] "
+body:
+  - type: input
+    id: version
+    attributes:
+      label: App version or commit and Android version
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps, expected behavior and actual behavior
+      description: Use synthetic records. Remove private data, backups, logs and keys.
+    validations:
+      required: true

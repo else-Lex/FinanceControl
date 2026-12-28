@@ -361,3 +361,29 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+# Private project material and local Android outputs
+/.local-recovery/
+/Finance Control DB/
+/FinanceControl DB/
+**/.gradle/
+**/.kotlin/
+**/build/
+**/local.properties
+*.apk
+*.aab
+*.apks
+*.jks
+*.keystore
+*.db
+*.db3
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+*.fcbackup
+*.csv
+*.ofx
+*.qfx
+*.qif
+.env
+.env.*
